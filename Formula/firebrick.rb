@@ -9,20 +9,20 @@ class Firebrick < Formula
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/wmeints/firebrick/releases/download/v0.16.0/firebrick-v0.16.0-aarch64-apple-darwin.tar.gz"
-      sha256 "bd90ac7818127e6ac86c8d056bcbf010af5a5af2a507f69f4c8cf2d18455885c"
+      url "https://github.com/wmeints/firebrick/releases/download/v0.17.0/firebrick-v0.17.0-aarch64-apple-darwin.tar.gz"
+      sha256 "9dd2d9db7b83c8314441e5c6ccd8bfd140348966c3d78ce8c16af2451876c975"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/wmeints/firebrick/releases/download/v0.16.0/firebrick-v0.16.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e45af91fc6d646f92e2de981b6ddcf977685259d719b600bd3819f3d001e9a52"
+      url "https://github.com/wmeints/firebrick/releases/download/v0.17.0/firebrick-v0.17.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1b1c1ae8557e5b73aa8c75f0a07b5154e14237fcec5bf07064b5944830993e1b"
     end
 
     on_arm do
-      url "https://github.com/wmeints/firebrick/releases/download/v0.16.0/firebrick-v0.16.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e475aaa7dc1850ce31257797d877f92b6ba6dd64bab6a4fe86b614ae67c46a22"
+      url "https://github.com/wmeints/firebrick/releases/download/v0.17.0/firebrick-v0.17.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "b7978bbbba672b0384cef0ace6c01151a656b74401960fb418e77fad4afd2430"
     end
   end
 
